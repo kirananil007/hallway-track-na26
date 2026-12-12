@@ -412,7 +412,7 @@
   },
   {
     "id": "1289832",
-    "title": "OpenChoreo: Developer Platform for Both Humans and Agents",
+    "title": "OpenRiti (formerly OpenChoreo): Developer Platform for Both Humans and Agents",
     "start": "2026-11-09T10:01:00-07:00",
     "end": "2026-11-09T10:06:00-07:00",
     "day": "2026-11-09",
@@ -423,7 +423,7 @@
     "speakers": [
       "Sameera Jayasoma"
     ],
-    "summary": "Kubernetes gives platform teams powerful building blocks. But turning those into a real developer experience takes months of work. OpenChoreo is a complete, open-source developer platform for…",
+    "summary": "OpenRiti (formerly OpenChoreo): Developer Platform for Both Humans and Agents - Sameera Jayasoma, Choreo Labs (formerly WSO2) Kubernetes gives platform teams powerful building blocks. But turning…",
     "url": "https://kubecon-cloudnativecon-north-america-2026.sessionize.com/session/1289832",
     "tags": [
       "observability",
@@ -4005,7 +4005,7 @@
   },
   {
     "id": "1334816",
-    "title": "After Admission: Kernel Enforcement for Agents Kyverno Let In",
+    "title": "Intelligent AI/ML Workload Placement At Scale: Unifying Kueue and Kyverno",
     "start": "2026-11-10T15:15:00-07:00",
     "end": "2026-11-10T15:40:00-07:00",
     "day": "2026-11-10",
@@ -4014,12 +4014,14 @@
     "type": "other",
     "level": "unknown",
     "speakers": [
-      "Sal Kimmich"
+      "Saurabh Garg"
     ],
-    "summary": "Kyverno decides what gets admitted. It has no say over what an agent does once its pod is Running. This demo starts there: an agent pod, image verified, told to clean up a namespace. It reaches for…",
+    "summary": "H100 rental prices have surged 29–55% YoY, making every idle or misplaced AI/ML workload a direct hit to the bottom line. Dispatching AI/ML workloads is solved. Intelligent placement across…",
     "url": "https://kubecon-cloudnativecon-north-america-2026.sessionize.com/session/1334816",
     "tags": [
-      "security"
+      "security",
+      "networking",
+      "ai-ml"
     ]
   },
   {
@@ -11006,7 +11008,7 @@
       "Isala Piyarisi",
       "Lakmal Warusawithana"
     ],
-    "summary": "MCP made our developer platform visible to agents, but that turned out to be the easy half, because listing tools is not the same as teaching an agent how a platform works. The model still has to know…",
+    "summary": "MCP Was the Easy Half, The Rest Was a Skill Issue - Lakmal Warusawithana, Choreo Labs (formerly WSO2) MCP made our developer platform visible to agents, but that turned out to be the easy half…",
     "url": "https://kubecon-cloudnativecon-north-america-2026.sessionize.com/session/1250882",
     "tags": [
       "platform-engineering",
